@@ -1,0 +1,12 @@
+# Used by the Supabase CLI: supabase functions deploy <name> --project-ref <your project ref>
+# game: every call must carry a player's sign-in token, so JWT verification stays on.
+[functions.game]
+verify_jwt = true
+
+# purchases (optional): RevenueCat calls it with its own secret, not a Supabase token.
+[functions.purchases]
+verify_jwt = false
+
+# admob-ssv (optional): Google calls it and signs every call; it sends no Supabase token.
+[functions.admob-ssv]
+verify_jwt = false

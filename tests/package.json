@@ -1,0 +1,12 @@
+{
+  "name": "wordit-security-tests",
+  "private": true,
+  "description": "Installs the Word'It SQL files in PGlite (Postgres in Node) and runs the security tests.",
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.5.10"
+  }
+}
